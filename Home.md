@@ -1,5 +1,3 @@
-
-<img width="427" height="342" alt="Screenshot 2026-10-29 081335" src="https://github.com/user-attachments/assets/42df536b-03ba-4067-a81a-7e6f41eaa1da" />
 Welcome to the Minecraft LCE for Windows wiki!
 To first get your edition, they will be down here
 
@@ -11,3 +9,10 @@ For Xbox 360 Edition (360 Revived) download the zip of Xbox 360 Edition and extr
 For the source code:
 
 I cannot upload the source code because of GitHub's under 2 GB limitation. It will be uploaded when i get LFS. The instructions will be here when i get LFS.
+
+
+
+
+
+
+<img width="1365" height="719" alt="Screenshot 2026-11-15 115758" src="https://github.com/user-attachments/assets/f5127c52-4a66-4b68-ba36-f459630d7f76" />
